@@ -185,6 +185,12 @@ Through this project, I gained practical experience in:
 - Classification using Logistic Regression.
 - Model evaluation using Scikit-learn.
 
+Here are the BI Screenshots-
+<img width="1116" height="630" alt="Screenshot 2026-12-11 212820" src="https://github.com/user-attachments/assets/330fac20-7bca-447a-b3d5-f7f447a60092" />
+<img width="1495" height="698" alt="Screenshot 2026-12-11 214339" src="https://github.com/user-attachments/assets/ae8a2742-f205-4153-ae7b-7432ad59dfe7" />
+<img width="1246" height="778" alt="Screenshot 2026-12-11 214359" src="https://github.com/user-attachments/assets/576f45e3-9bfe-45ae-9de4-00c53ffee41e" />
+<img width="862" height="693" alt="Screenshot 2026-12-11 214412" src="https://github.com/user-attachments/assets/6c2d0e2b-0a7d-4c01-90ca-f9bd571d5859" />
+
 ## Conclusion
 
 This project demonstrates how weather data can be analyzed to identify patterns associated with rainfall and how machine learning can be used to predict next-day rainfall.
