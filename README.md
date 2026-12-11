@@ -185,6 +185,10 @@ Through this project, I gained practical experience in:
 - Classification using Logistic Regression.
 - Model evaluation using Scikit-learn.
 
+  ## Here are the Screen Shots of the chats performed during the Analysis
+
+  
+
 ## Conclusion
 
 This project demonstrates how weather data can be analyzed to identify patterns associated with rainfall and how machine learning can be used to predict next-day rainfall.
